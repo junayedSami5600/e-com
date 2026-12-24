@@ -1,0 +1,9 @@
+.sf{--navy:var(--brand);--navy-d:color-mix(in srgb,var(--brand) 55%,#000);--copper:var(--accent);--copper-d:color-mix(in srgb,var(--accent) 80%,#000);--teal:var(--brand);--gold:color-mix(in srgb,var(--brand) 30%,#fff);--paper:#f7f8fa;font-family:system-ui,'Segoe UI',sans-serif}
+.sf .sf-head{background:var(--navy-d);border:0}
+.sf .head-row{padding-block:14px}
+.sf .sf-head a,.sf .sf-head .head-row button{color:#fff}
+.sf .sf-head .search{border:0;border-radius:10px;overflow:hidden;background:#fff}
+.sf .search button{background:var(--accent);color:#fff}
+.sf .logo img{height:52px}
+.sf button,.sf .btn{border-radius:10px}
+.sf input,.sf select,.sf textarea{border-radius:10px}
